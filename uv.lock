@@ -554,7 +554,7 @@ wheels = [
 
 [[package]]
 name = "espnet"
-version = "202611"
+version = "202612"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "configargparse" },
@@ -580,9 +580,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typeguard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7a/8b/d1df4a2f092ce6261d0902c941ec034f3fffde60c009ad8e31ecdd944d4a/espnet-202611.tar.gz", hash = "sha256:eb5816c4d2e4a18eaa2afacc2f8cf74f93e5534dec0fdcee0b2c89b6f7ddd1fd", size = 36199844, upload-time = "2026-10-23T04:32:54.537Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ae/20/0c82c780addba68201ce88b20378019f6c95fd99ac9d71042389957b80d1/espnet-202612.tar.gz", hash = "sha256:7565e4198ab5a3e14e4716f20ab90b1c655bcb35adbd74c0f255db4fb2779e31", size = 40131139, upload-time = "2026-11-29T18:24:29.247Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/34/9d/251dbf19ae38ec7d9e4eb2ec6b9077d1e590a9c6339cfbfc616c5520d4c2/espnet-202611-py3-none-any.whl", hash = "sha256:878069c6a5538c5da0f6826bc1cfcd338c53caa58c831f3fa8b4d38dd379278e", size = 4470316, upload-time = "2026-10-23T04:32:51.937Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/04/b7e4ed7f98346fb133f819a522485ba99fdcef8eb7f259618d54a890479c/espnet-202612-py3-none-any.whl", hash = "sha256:29d59851b54492d977a750f0b6f71671a6c33bd2dede0c3bb3fac8f99a0c4ab1", size = 6677254, upload-time = "2026-11-29T18:24:26.834Z" },
 ]
 
 [[package]]

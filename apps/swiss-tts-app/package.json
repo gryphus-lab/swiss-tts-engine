@@ -24,7 +24,7 @@
     "react-native": "0.88.1",
     "react-native-safe-area-context": "~5.11.1",
     "react-native-url-polyfill": "^4.0.0",
-    "syncpack": "^15.3.4"
+    "syncpack": "^15.3.5"
   },
   "devDependencies": {
     "@react-native/assets-registry": "0.88.1",

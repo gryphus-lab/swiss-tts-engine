@@ -11,7 +11,7 @@
     "test": "jest --coverage"
   },
   "dependencies": {
-    "@react-native-picker/picker": "2.13.1",
+    "@react-native-picker/picker": "2.13.4",
     "@react-native/jest-preset": "^0.88.1",
     "expo": "~58.1.1",
     "expo-asset": "~58.0.16",

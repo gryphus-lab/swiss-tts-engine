@@ -554,7 +554,7 @@ wheels = [
 
 [[package]]
 name = "espnet"
-version = "202612"
+version = "202612.post1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "configargparse" },
@@ -580,14 +580,14 @@ dependencies = [
     { name = "tqdm" },
     { name = "typeguard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ae/20/0c82c780addba68201ce88b20378019f6c95fd99ac9d71042389957b80d1/espnet-202612.tar.gz", hash = "sha256:7565e4198ab5a3e14e4716f20ab90b1c655bcb35adbd74c0f255db4fb2779e31", size = 40131139, upload-time = "2026-11-29T18:24:29.247Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/28/0a6d3ab854d9ba2fe84b525c97319dff300abe703da0351a53dddc369ef2/espnet-202612.post1.tar.gz", hash = "sha256:5334e14f35056172486a493fac51b04e0d5dbc08231247e89f42f650f5d48149", size = 41569233, upload-time = "2026-12-08T22:24:26.895Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b9/04/b7e4ed7f98346fb133f819a522485ba99fdcef8eb7f259618d54a890479c/espnet-202612-py3-none-any.whl", hash = "sha256:29d59851b54492d977a750f0b6f71671a6c33bd2dede0c3bb3fac8f99a0c4ab1", size = 6677254, upload-time = "2026-11-29T18:24:26.834Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/3e/9d90a3cffc9445a89ec9534c63f3d6449f4a701c4c7789fb7c610be48842/espnet-202612.post1-py3-none-any.whl", hash = "sha256:98b4146929c967d6db80db1a11b4981c33a5bc54c4c32a10ec1ce4d2b8ec63e0", size = 8001648, upload-time = "2026-12-08T22:24:24.235Z" },
 ]
 
 [[package]]
 name = "espnet-model-zoo"
-version = "0.1.11"
+version = "0.1.13"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "espnet" },
@@ -599,9 +599,9 @@ dependencies = [
     { name = "torchaudio" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5b/80/4b3db82f745dbe00021579c53996eb2f5aabe02383ffaad01414b2c81bbd/espnet_model_zoo-0.1.11.tar.gz", hash = "sha256:84bf9a0d02be1eaecaaee5c20a7e8659d358842a5b962ab3adb10cf8301045d1", size = 40997, upload-time = "2026-09-18T14:01:05.333Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/53/1e7f349ce712a4aac30dbc246b0496bacfa57216ea58392c9749cff44c1b/espnet_model_zoo-0.1.13.tar.gz", hash = "sha256:77097286b6935dc1e0891cefdd04f67a6e39136c1c6ca8f9e2cd4b5ed19e56a4", size = 66779, upload-time = "2026-12-08T20:54:28.043Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/28/84/61744c981868db706e0cb9d2d4f307a2233f9b92884ac4c17a5916032ab9/espnet_model_zoo-0.1.11-py3-none-any.whl", hash = "sha256:62b136e91f6fcacb807aff7aaeebba83367ef9a7e9a8070038aa064fb8f34aaf", size = 31356, upload-time = "2026-09-18T14:01:04.042Z" },
+    { url = "https://files.pythonhosted.org/packages/ab/85/6938c969dd489b47f14c1f2d9303ee4793a3b1e88fed68a68090c1587978/espnet_model_zoo-0.1.13-py3-none-any.whl", hash = "sha256:35cf4d5ea6812e39fa19ff1a16e9d9233c94ade89e024dbf74c2881cc992f593", size = 51572, upload-time = "2026-12-08T20:54:26.698Z" },
 ]
 
 [[package]]

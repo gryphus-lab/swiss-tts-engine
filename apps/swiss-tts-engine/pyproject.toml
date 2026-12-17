@@ -1,12 +1,12 @@
 [project]
 name = "swiss-tts-engine"
 # Kept in sync with the monorepo version (see /VERSIONING.md, scripts/check_version.py).
-version = "1.7.126"
+version = "1.7.127"
 description = "A multi-dialect Swiss German text-to-speech engine built on ESPnet."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "espnet>=2023.1",
+    "espnet>=202612.post1",
     "espnet-model-zoo>=0.1.6",
     "sentencepiece>=0.2.1",
     "soundfile>=0.12.1",

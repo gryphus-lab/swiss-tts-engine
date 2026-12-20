@@ -59,9 +59,7 @@ def _json_version(content: str | bytes, *keys: str) -> str:
 def _surface_versions(root: Path) -> dict[str, str]:
     package_lock = (root / APP_PACKAGE_LOCK_PATH).read_bytes()
     return {
-        ROOT_PYPROJECT_PATH: _toml_version(
-            (root / ROOT_PYPROJECT_PATH).read_bytes()
-        ),
+        ROOT_PYPROJECT_PATH: _toml_version((root / ROOT_PYPROJECT_PATH).read_bytes()),
         ENGINE_PYPROJECT_PATH: _toml_version(
             (root / ENGINE_PYPROJECT_PATH).read_bytes()
         ),
@@ -178,9 +176,7 @@ def main() -> int:
         app_json = json.loads(_read_ref_file(args.from_ref, VERSION_PATHS[-1]))
     else:
         surfaces = _surface_versions(ROOT)
-        app_json = json.loads(
-            (ROOT / APP_JSON_PATH).read_text(encoding="utf-8")
-        )
+        app_json = json.loads((ROOT / APP_JSON_PATH).read_text(encoding="utf-8"))
     errors = _validate_version(surfaces, app_json)
     semver = (
         next(iter(set(surfaces.values()))) if len(set(surfaces.values())) == 1 else None

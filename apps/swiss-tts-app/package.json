@@ -1,6 +1,6 @@
 {
   "name": "swiss-tts-app",
-  "version": "1.7.131",
+  "version": "1.7.132",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
